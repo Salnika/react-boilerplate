@@ -1,0 +1,10 @@
+{
+  "$schema": "https://oxc.rs/oxlint/config.schema.json",
+  "extends": ["recommended", "typescript", "react"],
+  "parserOptions": {
+    "project": "./tsconfig.json"
+  },
+  "rules": {
+    "no-console": "warn"
+  }
+}
