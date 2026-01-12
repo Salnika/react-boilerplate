@@ -1589,7 +1589,7 @@ __metadata:
     "@vitejs/plugin-react-swc": "npm:^4.2.2"
     "@vitest/coverage-v8": "npm:^4.0.16"
     jsdom: "npm:^27.3.0"
-    knip: "npm:^5.76.3"
+    knip: "npm:^5.80.2"
     oxlint: "npm:^1.35.0"
     react: "npm:^19.2.3"
     react-dom: "npm:^19.2.3"
@@ -2368,9 +2368,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"knip@npm:^5.76.3":
-  version: 5.76.3
-  resolution: "knip@npm:5.76.3"
+"knip@npm:^5.80.2":
+  version: 5.80.2
+  resolution: "knip@npm:5.80.2"
   dependencies:
     "@nodelib/fs.walk": "npm:^1.2.3"
     fast-glob: "npm:^3.3.3"
@@ -2390,7 +2390,7 @@ __metadata:
   bin:
     knip: bin/knip.js
     knip-bun: bin/knip-bun.js
-  checksum: 10c0/8d33974867af2e37aff25b230064c411f55577654c2993015527478344a6add1981f359fc3c15d65c3c482bc097dd3979d01baab770c869a7e69fba51a5980d9
+  checksum: 10c0/118d00a2c4989b6559aba724654b749944658a2536036289d5bd455aaa6cc414e3c561b1468143628543fa48cb5183d0473134f43915a2c22b0b3b97cb268603
   languageName: node
   linkType: hard
 
